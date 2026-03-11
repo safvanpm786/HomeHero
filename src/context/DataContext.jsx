@@ -5,7 +5,7 @@ export const useData = () => useContext(DataContext);
 
 export const DataProvider = ({ children }) => {
   const [services, setServices] = useState([
-    { id: 1, title: 'Expert Plumbing Repairs', provider: 'John Doe', rating: 4.8, reviews: 124, totalRatingScore: 595.2, price: 85, category: 'Plumbing', image: 'https://images.unsplash.com/photo-1607472586893-edb57cbce4ea?auto=format&fit=crop&q=80&w=400', badge: 'Top Rated', providerId: 'pro1' },
+    { id: 1, title: 'Expert Plumbing Repairs', provider: 'John Doe', rating: 4.8, reviews: 124, totalRatingScore: 595.2, price: 85, category: 'Plumbing', image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&q=80&w=400', badge: 'Top Rated', providerId: 'pro1' },
     { id: 2, title: 'Deep Home Cleaning', provider: 'Sparkle Maids', rating: 4.9, reviews: 312, totalRatingScore: 1528.8, price: 120, category: 'Cleaning', image: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&q=80&w=400', badge: null, providerId: 'pro2' },
     { id: 3, title: 'Professional Moving Help', provider: 'Swift Movers', rating: 4.7, reviews: 89, totalRatingScore: 418.3, price: 150, category: 'Moving', image: 'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&q=80&w=400', badge: 'Available Now', providerId: 'pro3' },
     { id: 4, title: 'Private Chef Experience', provider: 'Chef Gordon', rating: 5.0, reviews: 45, totalRatingScore: 225, price: 250, category: 'Chef', image: 'https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&q=80&w=400', badge: 'Premium', providerId: 'pro4' },
